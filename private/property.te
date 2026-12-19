@@ -1,5 +1,6 @@
 # Properties used only in /system
 system_internal_prop(adb_timeout_prop)
+system_internal_prop(valky_atelier_boot_prop)
 system_internal_prop(adbd_prop)
 system_internal_prop(adbd_tradeinmode_prop)
 system_internal_prop(aiseal_prop)
